@@ -1,4 +1,4 @@
-======================= **Welcome to the RedTestFramework guides page!** =======================
+========= **Welcome to the RedTestFramework guides page!** =========
 
 This is where some basic instructions will take place.
 
