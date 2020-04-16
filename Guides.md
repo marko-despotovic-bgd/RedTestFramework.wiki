@@ -1,8 +1,6 @@
-# **Welcome to the RedTestFramework guides page!**
-
 ## Synchronizing local directory with the remote repository
 
-### Creating a remot repository on Github
+### Creating a remote repository on Github
 
 1. Login to your Github account. 
 
@@ -14,7 +12,7 @@
 
 5. Copy current URL (Should be alike https://github.com/username/project-name and append .git at the end, so finally - `https://github.com/username/project-name.git`)
 
-### Synchronizing local with remote repo
+### Synchronizing local with the remote repo
 
 1. Using your terminal/command line, get inside the folder where your project files are kept: 
   `cd /path/to/my/project`. 
