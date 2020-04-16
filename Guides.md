@@ -6,7 +6,7 @@
 
 2. At the top right of any Github page, you should see a '+' icon. Click that, then select 'New Repository'. 
 
-3. Give your repository a name - ideally the same name as your local project. For example, if your local project's folder is called 'RED, name Github repository 'RED' as well.
+3. Give your repository a name - ideally the same name as your local project. For example, if your local project's folder is called 'RED', name Github repository 'RED' as well.
 
 4. Click 'Create Repository'.
 
@@ -17,7 +17,7 @@
 ## Make sure git is tracking your project.
 
 1. Using your terminal/command line, get inside the folder where your project files are kept: 
-  `cd /path/to/my/codebase`. 
+  `cd /path/to/my/project`. 
 
 2. Check if `git` is already initialized: `git status`
 
