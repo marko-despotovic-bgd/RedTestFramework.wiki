@@ -2,6 +2,4 @@
 
 Idea was to use some custom made xml file as a default run configuration. Came to that when tests started to pile, and I wanted more than one test (work in progress) to be executed, but not all that had been already written. So, grouped in suites, I would run only the group where WIP test is.
 After reading several articles, I came to the conclusion that I would not benefit much from creating Run Configuration mechanism. At least for automation coding level. I kept original logic that any CI (i.e. Jenkins) would use my custom suite xml file that would be placed within the project.
-
-**custom xml run file https://github.com/marko-despotovic-bgd/RedTestFramework/blob/master/testng.xml **
-
+[custom xml run file](https://github.com/marko-despotovic-bgd/RedTestFramework/blob/master/testng.xml)
