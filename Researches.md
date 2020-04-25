@@ -13,3 +13,7 @@ Benefit - configurable log files' sizes.
 
 https://www.baeldung.com/java-logging-rolling-file-appenders
 ***
+
+### Making testng.xml x-browser/x-suites customizable
+Idea was to make one file that will be so flexible that we can execute practically any combination of browser type and suite (priority-based).
+https://howtodoinjava.com/testng/testng-parameters/
