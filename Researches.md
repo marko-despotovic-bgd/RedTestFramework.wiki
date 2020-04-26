@@ -15,7 +15,7 @@ https://www.baeldung.com/java-logging-rolling-file-appenders
 ***
 
 ### Making testng.xml x-browser/x-suites customizable
-Idea was to make one file that will be so flexible that we can execute practically any combination of browser type and suite (priority-based). Further granularity would make no sense in suites/groups architecture.
+Idea was to make one file that will be so flexible that we can execute practically any combination of browser type (supported browsers - chrome, firefox , edge and ie) and suite (priority-based - critical, high, medium, low). Further granularity would make no sense in suites/groups architecture.
 
 https://howtodoinjava.com/testng/testng-parameters/
 ***
