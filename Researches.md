@@ -11,6 +11,12 @@ After reading several articles, I came to the conclusion that I would not benefi
 Using Rolling(File)Appender which extends suggested File Appender.
 Benefit - configurable log files' sizes.
 
+**Rolling based on:**
+1. File size
+2. Date and Time
+4. Size and Time
+3. Rolling With Automatic Compression
+
 https://www.baeldung.com/java-logging-rolling-file-appenders
 ***
 
