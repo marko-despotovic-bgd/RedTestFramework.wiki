@@ -3,7 +3,7 @@
 Idea was to use some custom made xml file as a default run configuration. Came to that when tests started to pile, and I wanted more than one test (work in progress) to be executed, but not all that had been already written. So, grouped in suites, I would run only the group where WIP test is.
 After reading several articles, I came to the conclusion that I would not benefit much from creating Run Configuration mechanism. At least for automation coding level. I kept original logic that any CI (i.e. Jenkins) would use my custom suite xml file that would be placed within the project.
 
-[custom xml run file](https://github.com/marko-despotovic-bgd/RedTestFramework/blob/master/testng.xml)
+[custom xml run file](https://github.com/marko-despotovic-bgd/RedTestFramework/blob/master/resources/runners/testng.xml)
 ***
 
 ### log4j.xml
@@ -26,3 +26,12 @@ Idea was to make one file that will be so flexible that we can execute practical
 https://howtodoinjava.com/testng/testng-parameters/
 ***
 
+### geckodriver.exec for Windows demands Visual Studio redistributable runtime installed on the system
+
+https://github.com/mozilla/geckodriver/releases
+
+`Windows:`
+
+`You must still have the Microsoft Visual Studio redistributable`
+`runtime installed on your system for the binary to run. This`
+`is a known bug which we weren't able to fix for this release.`
