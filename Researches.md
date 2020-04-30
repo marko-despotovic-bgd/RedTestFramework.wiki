@@ -35,3 +35,9 @@ https://github.com/mozilla/geckodriver/releases
 `You must still have the Microsoft Visual Studio redistributable`
 `runtime installed on your system for the binary to run. This`
 `is a known bug which we weren't able to fix for this release.`
+***
+
+### JDBC drivers should not be registered via `Class.forName()`
+
+https://community.sonarsource.com/t/jdbc-drivers-should-not-be-registered-via-class-forname/637
+***
