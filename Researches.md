@@ -39,9 +39,11 @@ https://github.com/mozilla/geckodriver/releases
 
 ### Database connector 8.0.* (20)
 
-* Driver class is com.mysql.**cj**.jdbc.Driver (was com.mysql.jdbc.Driver)
-* Class.forName() is deprecated
-* Make the connection to the db non-secure ("?useSSL=false&)
-* Issues with serverTimezone (java.lang.RuntimeException: java.sql.SQLException: The server time zone value 'Central Europe Summer Time' is unrecognized or represents more than one time zone. You must configure either the server or JDBC driver (via the 'serverTimezone' configuration property) to use a more specific time zone value if you want to utilize time zone support. "useUnicode=true&useJDBCCompliantTimezoneShift=true&useLegacyDatetimeCode=false&serverTimezone=UTC")
+* **Driver class is com.mysql.**cj**.jdbc.Driver** (was com.mysql.jdbc.Driver)
+* **Class.forName() is deprecated**
+* **Issues with serverTimezone** (java.lang.RuntimeException: java.sql.SQLException: The server time zone value 'Central Europe Summer Time' is unrecognized or represents more than one time zone. You must configure either the server or JDBC driver (via the 'serverTimezone' configuration property) to use a more specific time zone value if you want to utilize time zone support. "useUnicode=true&useJDBCCompliantTimezoneShift=true&useLegacyDatetimeCode=false&serverTimezone=UTC")
+
+https://www.codejava.net/java-se/jdbc/connect-to-mysql-database-via-jdbc
+
 ***
 
