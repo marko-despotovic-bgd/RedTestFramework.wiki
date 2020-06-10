@@ -39,8 +39,9 @@ You’ll probably want to create a .gitignore file right away, to indicate all o
 8. Refresh your Github repository view. All files should be added.
 
 ### Voila! You are all set and ready!
+--- 
 
-### Selenium Grid set-up:
+## Selenium Grid set-up:
 
 1. Download and install JDK on both hub and node(s) from https://www.oracle.com/java/technologies/javase-downloads.html
 2. Pick up a machine to serve as a Selenium hub and download a Selenium server from https://www.selenium.dev/downloads/
